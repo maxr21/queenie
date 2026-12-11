@@ -3,7 +3,6 @@ from puzzleGenerator import queen_setter, surrounding_diag
 import random
 
 from renderer import BoardRenderer
-BOARD_SIZE = 8
         
 def calculate_loss(board: Board, queen_list: list[Queen]):
     '''calculate the current loss'''
@@ -30,7 +29,7 @@ def update_regions(board: Board, queen_list: list[Queen]):
         c = queen.col
         queen.region = board.cells[r][c].region
 
-def solve(board: Board, renderer: BoardRenderer = None):
+def solve(board: Board, renderer: BoardRenderer = None) -> list[Queen]:
     if not board:
         raise ValueError("AYO WHERES THE BOARD")
     
