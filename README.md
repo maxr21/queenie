@@ -1,4 +1,5 @@
 # queenie
-Solving queen's faster than your peers is essential to your social image and personal success.
 
-This quick solver uses a min-conflict algorithm to quickly solve the puzzles.
+This fun script 'assists' you in solving queens.
+
+To run it, have python installed, install the packages in requirements.txt and then run the main.py file :)
