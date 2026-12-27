@@ -3,7 +3,7 @@ from puzzleGenerator import queen_setter, surrounding_diag
 import random
 
 from renderer import BoardRenderer
-        
+
 def calculate_loss(board: Board, queen_list: list[Queen]):
     '''calculate the current loss'''
     occupied_regions = set()
@@ -17,8 +17,7 @@ def calculate_loss(board: Board, queen_list: list[Queen]):
                 if queen_list[idx].row == cell.row and queen_list[idx].col == cell.col:
                     loss += 1
 
-        #print(f"surrounding for queen ({queen["row"]}, {queen["col"]}): {" ".join(str_surrounding)}")
-    loss += board.size - len(occupied_regions) # 2 queens 1 region    
+    loss += board.size - len(occupied_regions)
     
     return loss
             

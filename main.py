@@ -1,8 +1,8 @@
 from renderer import BoardRenderer
-from puzzleGenerator import queen_setter, region_creator
+from puzzleGenerator import queen_setter
 from solver import solve
-from base import Board
 import parser
+import time
 
 
 # demo_board = Board(8)
@@ -18,6 +18,6 @@ board.queens = queen_setter(board)
 solution = solve(board)
 
 parser.write_to_board(driver, solution)
-
+time.sleep(1)
 # renderer.update(demo_board, solution, "DONE!")
 # renderer.show()
