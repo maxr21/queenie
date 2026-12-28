@@ -18,6 +18,6 @@ board.queens = queen_setter(board)
 solution = solve(board)
 
 parser.write_to_board(driver, solution)
-time.sleep(1)
+time.sleep(5)
 # renderer.update(demo_board, solution, "DONE!")
 # renderer.show()
